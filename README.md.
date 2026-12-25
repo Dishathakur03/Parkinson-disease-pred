@@ -1,0 +1,149 @@
+# Parkinson's Disease Detection Using Machine Learning
+
+## Project Overview
+
+This project explores the detection of Parkinson's Disease using machine learning and deep learning techniques based on voice-related acoustic features.
+
+The main objective is to evaluate how different machine learning models perform across two Parkinson's disease datasets and investigate their ability to generalize to unseen subjects and external datasets.
+
+The project also focuses on reducing data leakage, handling class imbalance, identifying important acoustic biomarkers, and comparing model performance across different evaluation strategies.
+
+## Objectives
+
+- Develop machine learning models for Parkinson's Disease detection.
+- Compare performance across two different datasets.
+- Evaluate models using subject-aware cross-validation.
+- Investigate cross-dataset generalization.
+- Handle class imbalance using SMOTE.
+- Identify important features using SHAP.
+- Explore deep learning architectures for classification.
+
+## Datasets
+
+The project uses two datasets:
+
+1. **UCI Parkinson's Dataset**
+   - 195 voice recordings.
+   - 24 original columns.
+   - Contains acoustic measurements and disease status.
+
+2. **Dataset 489 – Replicated Acoustic Features**
+   - 240 voice recordings.
+   - 48 columns.
+   - Contains acoustic features, subject identifiers, and disease labels.
+
+Both datasets are used to investigate model performance and cross-dataset generalization.
+
+*Note: Dataset files are not included in this repository and must be obtained separately.*
+
+## Technologies & Libraries
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- SHAP
+- TensorFlow / Keras
+- Imbalanced-learn
+
+## Machine Learning Models
+
+The project experiments with:
+
+- Random Forest
+- Support Vector Machine (SVM)
+- Decision Tree
+- K-Nearest Neighbors (KNN)
+- Multi-Layer Perceptron (MLP)
+- AdaBoost
+- Voting Classifier
+
+### Deep Learning Models
+
+- Deep MLP
+- Hybrid LSTM-GRU
+
+## Methodology
+
+The project follows these major steps:
+
+1. Data loading and preprocessing.
+2. Feature selection and alignment between datasets.
+3. Feature scaling and normalization.
+4. Train-test splitting and subject-aware GroupKFold validation.
+5. Model training and performance evaluation.
+6. Class imbalance handling using SMOTE.
+7. Cross-dataset and external testing.
+8. Feature importance analysis using SHAP.
+9. Feature pruning and model comparison.
+
+## Evaluation Metrics
+
+The models are evaluated using:
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- ROC-AUC
+- Balanced Accuracy
+
+Subject-aware evaluation is included to reduce the risk of data leakage between recordings from the same subject.
+
+## Key Findings
+
+- Random Forest achieved an AUC of 0.844 in the initial subject-aware UCI evaluation.
+- Random Forest achieved an AUC of 0.8358 in the initial subject-aware evaluation of Dataset 489.
+- Cross-dataset testing revealed challenges in generalizing models between datasets.
+- Feature ablation experiments showed that different acoustic feature groups contribute differently to model performance.
+- On Dataset 489, the full acoustic feature set achieved a subject-aware AUC of 0.863 in the feature-ablation analysis.
+
+These findings highlight the importance of subject-aware validation and cross-dataset evaluation rather than relying only on standard train-test accuracy.
+
+## Explainable AI
+
+SHAP (SHapley Additive exPlanations) is used to investigate feature importance and understand how acoustic features contribute to model predictions.
+
+## How to Run
+
+1. Clone this repository:
+
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+
+2. Open the Jupyter Notebook in Google Colab or Jupyter Notebook.
+
+3. Install the required libraries:
+
+   ```bash
+   pip install pandas numpy scikit-learn matplotlib shap tensorflow imbalanced-learn
+   ```
+
+4. Upload the required dataset files when prompted by the notebook.
+
+5. Run the notebook cells in sequence.
+
+## Future Improvements
+
+- Improve cross-dataset generalization.
+- Explore additional feature engineering techniques.
+- Experiment with more robust subject-level validation.
+- Optimize model hyperparameters.
+- Investigate explainable AI techniques for better interpretability.
+
+## Disclaimer
+
+This project is developed for educational and research purposes. It is not intended to replace professional medical diagnosis or clinical assessment.
+
+## Author
+
+**Disha Thakur**
+
+B.Tech – Computer Science Engineering (AI & ML)
+
+DAVIET, Jalandhar
+
+- [LinkedIn](https://www.linkedin.com/in/disha-thakur-473b5633a/)
+- [GitHub](https://github.com/dishathakur03)
